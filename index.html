@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Friend Finder Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fab fa-facebook"></i>
+                <h1>Friend Finder Assistant</h1>
+            </div>
+            <p class="subtitle">Connect with people in the USA safely and strategically</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Strategy Section -->
+            <section class="strategy-section">
+                <h2><i class="fas fa-lightbulb"></i> Connection Strategy</h2>
+                <div class="strategy-grid">
+                    <div class="strategy-card">
+                        <h3>Target Demographics</h3>
+                        <div class="demographic-tags">
+                            <span class="tag">🇺🇸 USA Residents</span>
+                            <span class="tag">🏈 Sports Fans</span>
+                            <span class="tag">💼 Professionals</span>
+                            <span class="tag">👴 Elderly Community</span>
+                        </div>
+                    </div>
+                    <div class="strategy-card">
+                        <h3>Safe Practices</h3>
+                        <ul class="safety-list">
+                            <li><i class="fas fa-check"></i> Manual friend requests only</li>
+                            <li><i class="fas fa-check"></i> Personalized messages</li>
+                            <li><i class="fas fa-check"></i> Respect daily limits</li>
+                            <li><i class="fas fa-check"></i> Mutual friend focus</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Friend Finder Tool -->
+            <section class="finder-section">
+                <h2><i class="fas fa-search"></i> Friend Discovery Tool</h2>
+                <div class="finder-form">
+                    <div class="form-group">
+                        <label for="location">Location (City, State)</label>
+                        <input type="text" id="location" placeholder="e.g., New York, NY" value="New York, NY">
+                    </div>
+                    <div class="form-group">
+                        <label for="interests">Interests</label>
+                        <input type="text" id="interests" placeholder="e.g., football, golf, business" value="football, golf, business">
+                    </div>
+                    <div class="form-group">
+                        <label for="ageRange">Age Range</label>
+                        <select id="ageRange">
+                            <option value="25-35">25-35</option>
+                            <option value="35-45">35-45</option>
+                            <option value="45-55">45-55</option>
+                            <option value="55-65">55-65</option>
+                            <option value="65+">65+</option>
+                        </select>
+                    </div>
+                    <button id="findFriends" class="btn-primary">
+                        <i class="fas fa-search"></i> Find Potential Connections
+                    </button>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2><i class="fas fa-users"></i> Potential Connections</h2>
+                <div class="results-container" id="resultsContainer">
+                    <!-- Results will be populated here -->
+                </div>
+            </section>
+
+            <!-- Connection Tracker -->
+            <section class="tracker-section">
+                <h2><i class="fas fa-chart-line"></i> Connection Tracker</h2>
+                <div class="tracker-grid">
+                    <div class="tracker-card">
+                        <h3>Today's Activity</h3>
+                        <div class="tracker-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="todayRequests">0</span>
+                                <span class="stat-label">Friend Requests</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="todayMessages">0</span>
+                                <span class="stat-label">Messages Sent</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tracker-card">
+                        <h3>Weekly Progress</h3>
+                        <div class="tracker-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="weeklyConnections">0</span>
+                                <span class="stat-label">New Connections</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="responseRate">0%</span>
+                                <span class="stat-label">Response Rate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Safety Guidelines -->
+            <section class="safety-section">
+                <h2><i class="fas fa-shield-alt"></i> Safety Guidelines</h2>
+                <div class="guidelines-grid">
+                    <div class="guideline-card">
+                        <h3>Daily Limits</h3>
+                        <p>Send no more than 10-15 friend requests per day to avoid triggering Facebook's spam detection.</p>
+                    </div>
+                    <div class="guideline-card">
+                        <h3>Personalization</h3>
+                        <p>Always include a personalized message explaining why you want to connect.</p>
+                    </div>
+                    <div class="guideline-card">
+                        <h3>Timing</h3>
+                        <p>Space out your requests throughout the day, don't send them all at once.</p>
+                    </div>
+                    <div class="guideline-card">
+                        <h3>Quality Over Quantity</h3>
+                        <p>Focus on meaningful connections rather than just increasing your friend count.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
